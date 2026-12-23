@@ -1,0 +1,52 @@
+.underline:after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  border-radius: 5px;
+  background: #30849E;
+  z-index: -1;
+}
+
+.brand-image {
+  height: 50px;
+}
+
+.error-container {
+  width: fit-content;
+  padding: 0px;
+}
+
+.page-row {
+  width: fit-content;
+  margin: 0px;
+}
+
+.brand-nav {
+  margin: 0px;
+  padding: 0px;
+}
+
+.home-banner {
+  background: linear-gradient(rgba(35,35,35,0.75), rgba(35,35,35,0.75) 100%), url("/assets/img/photo-1507668077129-56e32842fceb.webp?h=9c1884b4369a069c3a9028fda5a522b2") center / cover;
+  height: 500px;
+}
+
+.spacer {
+  height: 55px;
+}
+
+.page-padding {
+  padding-bottom: 30px;
+}
+
+.page-divs {
+  max-width: 350px;
+}
+
+.headshot {
+  max-width: 500px;
+}
+
